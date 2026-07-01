@@ -1,0 +1,8 @@
+{
+  "name": "Repo hygiene",
+  "description": "Fail CI if generated outputs/caches are committed (calls reusable-workflows).",
+  "categories": [
+    "Continuous integration"
+  ],
+  "iconName": "octicon shield"
+}

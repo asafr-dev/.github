@@ -1,0 +1,13 @@
+{
+  "name": "CI (Python)",
+  "description": "Starter CI workflow for Python repos (calls reusable-workflows).",
+  "categories": [
+    "Python",
+    "Continuous integration"
+  ],
+  "filePatterns": [
+    "pyproject.toml",
+    "requirements.txt"
+  ],
+  "iconName": "octicon beaker"
+}

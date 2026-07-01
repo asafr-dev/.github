@@ -1,0 +1,13 @@
+name: repo-hygiene
+
+on:
+  push:
+    branches: [ $default-branch ]
+  pull_request:
+    branches: [ $default-branch ]
+
+jobs:
+  hygiene:
+    uses: asafr-dev/reusable-workflows/.github/workflows/reusable-repo-hygiene.yml@v1
+    with:
+      strict: true

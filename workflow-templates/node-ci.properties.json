@@ -1,0 +1,13 @@
+{
+  "name": "CI (Node)",
+  "description": "Starter CI workflow for Node/TS repos (calls reusable-workflows).",
+  "categories": [
+    "JavaScript",
+    "TypeScript",
+    "Continuous integration"
+  ],
+  "filePatterns": [
+    "package.json"
+  ],
+  "iconName": "octicon package"
+}

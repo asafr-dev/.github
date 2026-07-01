@@ -1,0 +1,12 @@
+{
+  "name": "CodeQL (JS/TS)",
+  "description": "Code scanning for JavaScript/TypeScript (calls reusable-workflows).",
+  "categories": [
+    "Security",
+    "Code scanning"
+  ],
+  "filePatterns": [
+    "package.json"
+  ],
+  "iconName": "octicon shield-check"
+}

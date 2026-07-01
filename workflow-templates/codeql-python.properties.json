@@ -1,0 +1,13 @@
+{
+  "name": "CodeQL (Python)",
+  "description": "Code scanning for Python (calls reusable-workflows).",
+  "categories": [
+    "Security",
+    "Code scanning"
+  ],
+  "filePatterns": [
+    "pyproject.toml",
+    "requirements.txt"
+  ],
+  "iconName": "octicon shield-check"
+}
